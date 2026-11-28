@@ -1,0 +1,1061 @@
+{
+  "results": [
+    {
+      "fixture": "jpeg",
+      "mode": "edit",
+      "file": "outputs/jpeg-edit.jpeg",
+      "sourceSha256": "97fc9edc4263e68aaa095bd52351ef8cdadc701dcd19d35f29c75b249b844d00",
+      "sourcePayloadSha256": "d91c4de1bc7474611406eb46c4ce5abbd0ee73c226dc73766bf25b55bac54548",
+      "sourceDecodedSha256": "7102b42d9c3577e6d98d48bcf1996ac1fe0e47442b57406d855cfe6e1248eddd",
+      "outputSha256": "0320d62f61d9a1e150b2d16710f6caaf08a2b87674dcf57159819a2e726093ac",
+      "payloadSha256": "d91c4de1bc7474611406eb46c4ce5abbd0ee73c226dc73766bf25b55bac54548",
+      "decodedSha256": "7102b42d9c3577e6d98d48bcf1996ac1fe0e47442b57406d855cfe6e1248eddd",
+      "payloadUnchanged": true,
+      "pixelsUnchanged": true,
+      "width": 3,
+      "height": 2,
+      "pages": 1,
+      "bitsPerSample": 8,
+      "before": {
+        "artist": "Synthetic Author",
+        "make": "Synthetic Camera",
+        "latitude": 46.5,
+        "longitude": 11.8
+      },
+      "after": {
+        "artist": "Fidelity Edited",
+        "make": "Fidelity Camera",
+        "latitude": -33.5,
+        "longitude": 151.20000000000002
+      }
+    },
+    {
+      "fixture": "jpeg",
+      "mode": "gps",
+      "file": "outputs/jpeg-gps.jpeg",
+      "sourceSha256": "97fc9edc4263e68aaa095bd52351ef8cdadc701dcd19d35f29c75b249b844d00",
+      "sourcePayloadSha256": "d91c4de1bc7474611406eb46c4ce5abbd0ee73c226dc73766bf25b55bac54548",
+      "sourceDecodedSha256": "7102b42d9c3577e6d98d48bcf1996ac1fe0e47442b57406d855cfe6e1248eddd",
+      "outputSha256": "2e46d1a7c782b7692f64c1bb434344787fbfe30022e297aff77798b6a925d124",
+      "payloadSha256": "d91c4de1bc7474611406eb46c4ce5abbd0ee73c226dc73766bf25b55bac54548",
+      "decodedSha256": "7102b42d9c3577e6d98d48bcf1996ac1fe0e47442b57406d855cfe6e1248eddd",
+      "payloadUnchanged": true,
+      "pixelsUnchanged": true,
+      "width": 3,
+      "height": 2,
+      "pages": 1,
+      "bitsPerSample": 8,
+      "before": {
+        "artist": "Synthetic Author",
+        "make": "Synthetic Camera",
+        "latitude": 46.5,
+        "longitude": 11.8
+      },
+      "after": {
+        "artist": "Synthetic Author",
+        "make": "Synthetic Camera",
+        "latitude": null,
+        "longitude": null
+      }
+    },
+    {
+      "fixture": "jpeg",
+      "mode": "exif",
+      "file": "outputs/jpeg-exif.jpeg",
+      "sourceSha256": "97fc9edc4263e68aaa095bd52351ef8cdadc701dcd19d35f29c75b249b844d00",
+      "sourcePayloadSha256": "d91c4de1bc7474611406eb46c4ce5abbd0ee73c226dc73766bf25b55bac54548",
+      "sourceDecodedSha256": "7102b42d9c3577e6d98d48bcf1996ac1fe0e47442b57406d855cfe6e1248eddd",
+      "outputSha256": "2fdeff32dd8ff018facc09a6a367a79ea125019ba684f0270914df42210ec967",
+      "payloadSha256": "d91c4de1bc7474611406eb46c4ce5abbd0ee73c226dc73766bf25b55bac54548",
+      "decodedSha256": "7102b42d9c3577e6d98d48bcf1996ac1fe0e47442b57406d855cfe6e1248eddd",
+      "payloadUnchanged": true,
+      "pixelsUnchanged": true,
+      "width": 3,
+      "height": 2,
+      "pages": 1,
+      "bitsPerSample": 8,
+      "before": {
+        "artist": "Synthetic Author",
+        "make": "Synthetic Camera",
+        "latitude": 46.5,
+        "longitude": 11.8
+      },
+      "after": {
+        "artist": null,
+        "make": null,
+        "latitude": null,
+        "longitude": null
+      }
+    },
+    {
+      "fixture": "jpeg",
+      "mode": "all",
+      "file": "outputs/jpeg-all.jpeg",
+      "sourceSha256": "97fc9edc4263e68aaa095bd52351ef8cdadc701dcd19d35f29c75b249b844d00",
+      "sourcePayloadSha256": "d91c4de1bc7474611406eb46c4ce5abbd0ee73c226dc73766bf25b55bac54548",
+      "sourceDecodedSha256": "7102b42d9c3577e6d98d48bcf1996ac1fe0e47442b57406d855cfe6e1248eddd",
+      "outputSha256": "2fdeff32dd8ff018facc09a6a367a79ea125019ba684f0270914df42210ec967",
+      "payloadSha256": "d91c4de1bc7474611406eb46c4ce5abbd0ee73c226dc73766bf25b55bac54548",
+      "decodedSha256": "7102b42d9c3577e6d98d48bcf1996ac1fe0e47442b57406d855cfe6e1248eddd",
+      "payloadUnchanged": true,
+      "pixelsUnchanged": true,
+      "width": 3,
+      "height": 2,
+      "pages": 1,
+      "bitsPerSample": 8,
+      "before": {
+        "artist": "Synthetic Author",
+        "make": "Synthetic Camera",
+        "latitude": 46.5,
+        "longitude": 11.8
+      },
+      "after": {
+        "artist": null,
+        "make": null,
+        "latitude": null,
+        "longitude": null
+      }
+    },
+    {
+      "fixture": "png",
+      "mode": "edit",
+      "file": "outputs/png-edit.png",
+      "sourceSha256": "4f9fe067303381f4d864bdf7cca0f3156aaec3f4846563b316218db132c2ddc9",
+      "sourcePayloadSha256": "9a9b7602ccbbf1c53ab63e3a62be7719e8286d82b27c764c713b36c5c657e6bf",
+      "sourceDecodedSha256": "fa2a49ee31127d8ee4c2cb49f6cd4837a35560d35f9174bb1becd5c3419abba9",
+      "outputSha256": "ff50953bb27b63ff6eb152617253a5dfbd7fbed981ee7d8e03eeb19e370397d8",
+      "payloadSha256": "9a9b7602ccbbf1c53ab63e3a62be7719e8286d82b27c764c713b36c5c657e6bf",
+      "decodedSha256": "fa2a49ee31127d8ee4c2cb49f6cd4837a35560d35f9174bb1becd5c3419abba9",
+      "payloadUnchanged": true,
+      "pixelsUnchanged": true,
+      "width": 3,
+      "height": 2,
+      "pages": 1,
+      "bitsPerSample": 8,
+      "before": {
+        "artist": "Synthetic Author",
+        "make": "Synthetic Camera",
+        "latitude": 46.5,
+        "longitude": 11.8
+      },
+      "after": {
+        "artist": "Fidelity Edited",
+        "make": "Fidelity Camera",
+        "latitude": -33.5,
+        "longitude": 151.20000000000002
+      }
+    },
+    {
+      "fixture": "png",
+      "mode": "gps",
+      "file": "outputs/png-gps.png",
+      "sourceSha256": "4f9fe067303381f4d864bdf7cca0f3156aaec3f4846563b316218db132c2ddc9",
+      "sourcePayloadSha256": "9a9b7602ccbbf1c53ab63e3a62be7719e8286d82b27c764c713b36c5c657e6bf",
+      "sourceDecodedSha256": "fa2a49ee31127d8ee4c2cb49f6cd4837a35560d35f9174bb1becd5c3419abba9",
+      "outputSha256": "da82e316bab6503bc5a6adc9620bb4b3080f9b18432192af85d874cec369d304",
+      "payloadSha256": "9a9b7602ccbbf1c53ab63e3a62be7719e8286d82b27c764c713b36c5c657e6bf",
+      "decodedSha256": "fa2a49ee31127d8ee4c2cb49f6cd4837a35560d35f9174bb1becd5c3419abba9",
+      "payloadUnchanged": true,
+      "pixelsUnchanged": true,
+      "width": 3,
+      "height": 2,
+      "pages": 1,
+      "bitsPerSample": 8,
+      "before": {
+        "artist": "Synthetic Author",
+        "make": "Synthetic Camera",
+        "latitude": 46.5,
+        "longitude": 11.8
+      },
+      "after": {
+        "artist": "Synthetic Author",
+        "make": "Synthetic Camera",
+        "latitude": null,
+        "longitude": null
+      }
+    },
+    {
+      "fixture": "png",
+      "mode": "exif",
+      "file": "outputs/png-exif.png",
+      "sourceSha256": "4f9fe067303381f4d864bdf7cca0f3156aaec3f4846563b316218db132c2ddc9",
+      "sourcePayloadSha256": "9a9b7602ccbbf1c53ab63e3a62be7719e8286d82b27c764c713b36c5c657e6bf",
+      "sourceDecodedSha256": "fa2a49ee31127d8ee4c2cb49f6cd4837a35560d35f9174bb1becd5c3419abba9",
+      "outputSha256": "5622d4a17336a1530918f3a252a619ea81690c999605e27b71fafc7d6f9ef808",
+      "payloadSha256": "9a9b7602ccbbf1c53ab63e3a62be7719e8286d82b27c764c713b36c5c657e6bf",
+      "decodedSha256": "fa2a49ee31127d8ee4c2cb49f6cd4837a35560d35f9174bb1becd5c3419abba9",
+      "payloadUnchanged": true,
+      "pixelsUnchanged": true,
+      "width": 3,
+      "height": 2,
+      "pages": 1,
+      "bitsPerSample": 8,
+      "before": {
+        "artist": "Synthetic Author",
+        "make": "Synthetic Camera",
+        "latitude": 46.5,
+        "longitude": 11.8
+      },
+      "after": {
+        "artist": null,
+        "make": null,
+        "latitude": null,
+        "longitude": null
+      }
+    },
+    {
+      "fixture": "png",
+      "mode": "all",
+      "file": "outputs/png-all.png",
+      "sourceSha256": "4f9fe067303381f4d864bdf7cca0f3156aaec3f4846563b316218db132c2ddc9",
+      "sourcePayloadSha256": "9a9b7602ccbbf1c53ab63e3a62be7719e8286d82b27c764c713b36c5c657e6bf",
+      "sourceDecodedSha256": "fa2a49ee31127d8ee4c2cb49f6cd4837a35560d35f9174bb1becd5c3419abba9",
+      "outputSha256": "5622d4a17336a1530918f3a252a619ea81690c999605e27b71fafc7d6f9ef808",
+      "payloadSha256": "9a9b7602ccbbf1c53ab63e3a62be7719e8286d82b27c764c713b36c5c657e6bf",
+      "decodedSha256": "fa2a49ee31127d8ee4c2cb49f6cd4837a35560d35f9174bb1becd5c3419abba9",
+      "payloadUnchanged": true,
+      "pixelsUnchanged": true,
+      "width": 3,
+      "height": 2,
+      "pages": 1,
+      "bitsPerSample": 8,
+      "before": {
+        "artist": "Synthetic Author",
+        "make": "Synthetic Camera",
+        "latitude": 46.5,
+        "longitude": 11.8
+      },
+      "after": {
+        "artist": null,
+        "make": null,
+        "latitude": null,
+        "longitude": null
+      }
+    },
+    {
+      "fixture": "webp-lossless",
+      "mode": "edit",
+      "file": "outputs/webp-lossless-edit.webp",
+      "sourceSha256": "fd6030a1765d6bdd52c59c3ed7a91ce2beb59863d2e15d94b5f9a993ca84ef0c",
+      "sourcePayloadSha256": "e02292fb953efc46d92e74cd60c4e32596cf3c62fb6e6b13a142dee062bc16ec",
+      "sourceDecodedSha256": "79edb9bca0862267632dc957812bde6c33267d057f2285708fba9d1a973dd95a",
+      "outputSha256": "0f8c0f01a053d48eaf646c4509c86d3ad1c9d6c6296a8ba789365c7fd0e5d944",
+      "payloadSha256": "e02292fb953efc46d92e74cd60c4e32596cf3c62fb6e6b13a142dee062bc16ec",
+      "decodedSha256": "79edb9bca0862267632dc957812bde6c33267d057f2285708fba9d1a973dd95a",
+      "payloadUnchanged": true,
+      "pixelsUnchanged": true,
+      "width": 3,
+      "height": 2,
+      "pages": 1,
+      "bitsPerSample": 8,
+      "before": {
+        "artist": "Synthetic Author",
+        "make": "Synthetic Camera",
+        "latitude": 46.5,
+        "longitude": 11.8
+      },
+      "after": {
+        "artist": "Fidelity Edited",
+        "make": "Fidelity Camera",
+        "latitude": -33.5,
+        "longitude": 151.20000000000002
+      }
+    },
+    {
+      "fixture": "webp-lossless",
+      "mode": "gps",
+      "file": "outputs/webp-lossless-gps.webp",
+      "sourceSha256": "fd6030a1765d6bdd52c59c3ed7a91ce2beb59863d2e15d94b5f9a993ca84ef0c",
+      "sourcePayloadSha256": "e02292fb953efc46d92e74cd60c4e32596cf3c62fb6e6b13a142dee062bc16ec",
+      "sourceDecodedSha256": "79edb9bca0862267632dc957812bde6c33267d057f2285708fba9d1a973dd95a",
+      "outputSha256": "aed04a6c36d7fe1ccae37f5da770fb00ffc0f1b658c9115d277f3716f7382a3c",
+      "payloadSha256": "e02292fb953efc46d92e74cd60c4e32596cf3c62fb6e6b13a142dee062bc16ec",
+      "decodedSha256": "79edb9bca0862267632dc957812bde6c33267d057f2285708fba9d1a973dd95a",
+      "payloadUnchanged": true,
+      "pixelsUnchanged": true,
+      "width": 3,
+      "height": 2,
+      "pages": 1,
+      "bitsPerSample": 8,
+      "before": {
+        "artist": "Synthetic Author",
+        "make": "Synthetic Camera",
+        "latitude": 46.5,
+        "longitude": 11.8
+      },
+      "after": {
+        "artist": "Synthetic Author",
+        "make": "Synthetic Camera",
+        "latitude": null,
+        "longitude": null
+      }
+    },
+    {
+      "fixture": "webp-lossless",
+      "mode": "exif",
+      "file": "outputs/webp-lossless-exif.webp",
+      "sourceSha256": "3f637198e324d3958d8d1cb58fffdac5c467be8fb57618da6da6794d1a95f5e3",
+      "sourcePayloadSha256": "e02292fb953efc46d92e74cd60c4e32596cf3c62fb6e6b13a142dee062bc16ec",
+      "sourceDecodedSha256": "79edb9bca0862267632dc957812bde6c33267d057f2285708fba9d1a973dd95a",
+      "outputSha256": "5cef5527a68cea8906de12b6f3526a62a5bf597c5053a825c09498f70ae8faa0",
+      "payloadSha256": "e02292fb953efc46d92e74cd60c4e32596cf3c62fb6e6b13a142dee062bc16ec",
+      "decodedSha256": "79edb9bca0862267632dc957812bde6c33267d057f2285708fba9d1a973dd95a",
+      "payloadUnchanged": true,
+      "pixelsUnchanged": true,
+      "width": 3,
+      "height": 2,
+      "pages": 1,
+      "bitsPerSample": 8,
+      "before": {
+        "artist": "Synthetic Author",
+        "make": "Synthetic Camera",
+        "latitude": 46.5,
+        "longitude": 11.8
+      },
+      "after": {
+        "artist": null,
+        "make": null,
+        "latitude": null,
+        "longitude": null
+      }
+    },
+    {
+      "fixture": "webp-lossless",
+      "mode": "all",
+      "file": "outputs/webp-lossless-all.webp",
+      "sourceSha256": "3f637198e324d3958d8d1cb58fffdac5c467be8fb57618da6da6794d1a95f5e3",
+      "sourcePayloadSha256": "e02292fb953efc46d92e74cd60c4e32596cf3c62fb6e6b13a142dee062bc16ec",
+      "sourceDecodedSha256": "79edb9bca0862267632dc957812bde6c33267d057f2285708fba9d1a973dd95a",
+      "outputSha256": "5cef5527a68cea8906de12b6f3526a62a5bf597c5053a825c09498f70ae8faa0",
+      "payloadSha256": "e02292fb953efc46d92e74cd60c4e32596cf3c62fb6e6b13a142dee062bc16ec",
+      "decodedSha256": "79edb9bca0862267632dc957812bde6c33267d057f2285708fba9d1a973dd95a",
+      "payloadUnchanged": true,
+      "pixelsUnchanged": true,
+      "width": 3,
+      "height": 2,
+      "pages": 1,
+      "bitsPerSample": 8,
+      "before": {
+        "artist": "Synthetic Author",
+        "make": "Synthetic Camera",
+        "latitude": 46.5,
+        "longitude": 11.8
+      },
+      "after": {
+        "artist": null,
+        "make": null,
+        "latitude": null,
+        "longitude": null
+      }
+    },
+    {
+      "fixture": "webp-lossy",
+      "mode": "edit",
+      "file": "outputs/webp-lossy-edit.webp",
+      "sourceSha256": "2b78bc66168d3ea017356631f304a1d071551b7eeb0c86b0a6afae863df67ac6",
+      "sourcePayloadSha256": "9b0e333f5cd01d9dee740355a17fe55afdf2d369f500ce62d5ed93ba32190d64",
+      "sourceDecodedSha256": "b5651939164fb694fe9c5cbef3c20f38d98cf4f04e4be5c9e9ad9bbce05a9d67",
+      "outputSha256": "2e62b776caf7405f736d6b9adbda51a5837a1a065cfb3d8709b5f9c9bb3b6ea6",
+      "payloadSha256": "9b0e333f5cd01d9dee740355a17fe55afdf2d369f500ce62d5ed93ba32190d64",
+      "decodedSha256": "b5651939164fb694fe9c5cbef3c20f38d98cf4f04e4be5c9e9ad9bbce05a9d67",
+      "payloadUnchanged": true,
+      "pixelsUnchanged": true,
+      "width": 3,
+      "height": 2,
+      "pages": 1,
+      "bitsPerSample": 8,
+      "before": {
+        "artist": "Synthetic Author",
+        "make": "Synthetic Camera",
+        "latitude": 46.5,
+        "longitude": 11.8
+      },
+      "after": {
+        "artist": "Fidelity Edited",
+        "make": "Fidelity Camera",
+        "latitude": -33.5,
+        "longitude": 151.20000000000002
+      }
+    },
+    {
+      "fixture": "webp-lossy",
+      "mode": "gps",
+      "file": "outputs/webp-lossy-gps.webp",
+      "sourceSha256": "2b78bc66168d3ea017356631f304a1d071551b7eeb0c86b0a6afae863df67ac6",
+      "sourcePayloadSha256": "9b0e333f5cd01d9dee740355a17fe55afdf2d369f500ce62d5ed93ba32190d64",
+      "sourceDecodedSha256": "b5651939164fb694fe9c5cbef3c20f38d98cf4f04e4be5c9e9ad9bbce05a9d67",
+      "outputSha256": "01d1343e338ec1674ab9829d12e7062cc8179639fa0ee3375a37363530bfe476",
+      "payloadSha256": "9b0e333f5cd01d9dee740355a17fe55afdf2d369f500ce62d5ed93ba32190d64",
+      "decodedSha256": "b5651939164fb694fe9c5cbef3c20f38d98cf4f04e4be5c9e9ad9bbce05a9d67",
+      "payloadUnchanged": true,
+      "pixelsUnchanged": true,
+      "width": 3,
+      "height": 2,
+      "pages": 1,
+      "bitsPerSample": 8,
+      "before": {
+        "artist": "Synthetic Author",
+        "make": "Synthetic Camera",
+        "latitude": 46.5,
+        "longitude": 11.8
+      },
+      "after": {
+        "artist": "Synthetic Author",
+        "make": "Synthetic Camera",
+        "latitude": null,
+        "longitude": null
+      }
+    },
+    {
+      "fixture": "webp-lossy",
+      "mode": "exif",
+      "file": "outputs/webp-lossy-exif.webp",
+      "sourceSha256": "d88f65ab6dde0ae3709faac140483a4d732ab7eba8c73ce46a23243ccadea363",
+      "sourcePayloadSha256": "9b0e333f5cd01d9dee740355a17fe55afdf2d369f500ce62d5ed93ba32190d64",
+      "sourceDecodedSha256": "b5651939164fb694fe9c5cbef3c20f38d98cf4f04e4be5c9e9ad9bbce05a9d67",
+      "outputSha256": "75c63782d3d0ee6433328b97e315228c93070c5ee2258f4338d44929f9a4f557",
+      "payloadSha256": "9b0e333f5cd01d9dee740355a17fe55afdf2d369f500ce62d5ed93ba32190d64",
+      "decodedSha256": "b5651939164fb694fe9c5cbef3c20f38d98cf4f04e4be5c9e9ad9bbce05a9d67",
+      "payloadUnchanged": true,
+      "pixelsUnchanged": true,
+      "width": 3,
+      "height": 2,
+      "pages": 1,
+      "bitsPerSample": 8,
+      "before": {
+        "artist": "Synthetic Author",
+        "make": "Synthetic Camera",
+        "latitude": 46.5,
+        "longitude": 11.8
+      },
+      "after": {
+        "artist": null,
+        "make": null,
+        "latitude": null,
+        "longitude": null
+      }
+    },
+    {
+      "fixture": "webp-lossy",
+      "mode": "all",
+      "file": "outputs/webp-lossy-all.webp",
+      "sourceSha256": "d88f65ab6dde0ae3709faac140483a4d732ab7eba8c73ce46a23243ccadea363",
+      "sourcePayloadSha256": "9b0e333f5cd01d9dee740355a17fe55afdf2d369f500ce62d5ed93ba32190d64",
+      "sourceDecodedSha256": "b5651939164fb694fe9c5cbef3c20f38d98cf4f04e4be5c9e9ad9bbce05a9d67",
+      "outputSha256": "75c63782d3d0ee6433328b97e315228c93070c5ee2258f4338d44929f9a4f557",
+      "payloadSha256": "9b0e333f5cd01d9dee740355a17fe55afdf2d369f500ce62d5ed93ba32190d64",
+      "decodedSha256": "b5651939164fb694fe9c5cbef3c20f38d98cf4f04e4be5c9e9ad9bbce05a9d67",
+      "payloadUnchanged": true,
+      "pixelsUnchanged": true,
+      "width": 3,
+      "height": 2,
+      "pages": 1,
+      "bitsPerSample": 8,
+      "before": {
+        "artist": "Synthetic Author",
+        "make": "Synthetic Camera",
+        "latitude": 46.5,
+        "longitude": 11.8
+      },
+      "after": {
+        "artist": null,
+        "make": null,
+        "latitude": null,
+        "longitude": null
+      }
+    },
+    {
+      "fixture": "tiff-lzw",
+      "mode": "edit",
+      "file": "outputs/tiff-lzw-edit.tiff",
+      "sourceSha256": "6a93074203a54132791cd3c0dd968497852aa90714dab2dc56952a4462dcbaf4",
+      "sourcePayloadSha256": "d64fbc127a00ac8495f0e9f1d2e9303ab8bc064c840117f90b615fc094ec8d53",
+      "sourceDecodedSha256": "fa2a49ee31127d8ee4c2cb49f6cd4837a35560d35f9174bb1becd5c3419abba9",
+      "outputSha256": "44329be5e36c1dd6dc24ba75facc05683d21f36b148f77ce69661ed0ba23b759",
+      "payloadSha256": "d64fbc127a00ac8495f0e9f1d2e9303ab8bc064c840117f90b615fc094ec8d53",
+      "decodedSha256": "fa2a49ee31127d8ee4c2cb49f6cd4837a35560d35f9174bb1becd5c3419abba9",
+      "payloadUnchanged": true,
+      "pixelsUnchanged": true,
+      "width": 3,
+      "height": 2,
+      "pages": 1,
+      "bitsPerSample": 8,
+      "before": {
+        "artist": "Synthetic Author",
+        "make": "Synthetic Camera",
+        "latitude": 46.5,
+        "longitude": 11.8
+      },
+      "after": {
+        "artist": "Fidelity Edited",
+        "make": "Fidelity Camera",
+        "latitude": -33.5,
+        "longitude": 151.20000000000002
+      }
+    },
+    {
+      "fixture": "tiff-lzw",
+      "mode": "gps",
+      "file": "outputs/tiff-lzw-gps.tiff",
+      "sourceSha256": "6a93074203a54132791cd3c0dd968497852aa90714dab2dc56952a4462dcbaf4",
+      "sourcePayloadSha256": "d64fbc127a00ac8495f0e9f1d2e9303ab8bc064c840117f90b615fc094ec8d53",
+      "sourceDecodedSha256": "fa2a49ee31127d8ee4c2cb49f6cd4837a35560d35f9174bb1becd5c3419abba9",
+      "outputSha256": "e97565ee5aaba91a8efec970e82af38332f9af6430b7411f8247c54617854a76",
+      "payloadSha256": "d64fbc127a00ac8495f0e9f1d2e9303ab8bc064c840117f90b615fc094ec8d53",
+      "decodedSha256": "fa2a49ee31127d8ee4c2cb49f6cd4837a35560d35f9174bb1becd5c3419abba9",
+      "payloadUnchanged": true,
+      "pixelsUnchanged": true,
+      "width": 3,
+      "height": 2,
+      "pages": 1,
+      "bitsPerSample": 8,
+      "before": {
+        "artist": "Synthetic Author",
+        "make": "Synthetic Camera",
+        "latitude": 46.5,
+        "longitude": 11.8
+      },
+      "after": {
+        "artist": "Synthetic Author",
+        "make": "Synthetic Camera",
+        "latitude": null,
+        "longitude": null
+      }
+    },
+    {
+      "fixture": "tiff-lzw",
+      "mode": "exif",
+      "file": "outputs/tiff-lzw-exif.tiff",
+      "sourceSha256": "6a93074203a54132791cd3c0dd968497852aa90714dab2dc56952a4462dcbaf4",
+      "sourcePayloadSha256": "d64fbc127a00ac8495f0e9f1d2e9303ab8bc064c840117f90b615fc094ec8d53",
+      "sourceDecodedSha256": "fa2a49ee31127d8ee4c2cb49f6cd4837a35560d35f9174bb1becd5c3419abba9",
+      "outputSha256": "39c2dbda3911a418a6eb2784affd82ae2c1c7d1be8340e23a139b5b88a5fce52",
+      "payloadSha256": "d64fbc127a00ac8495f0e9f1d2e9303ab8bc064c840117f90b615fc094ec8d53",
+      "decodedSha256": "fa2a49ee31127d8ee4c2cb49f6cd4837a35560d35f9174bb1becd5c3419abba9",
+      "payloadUnchanged": true,
+      "pixelsUnchanged": true,
+      "width": 3,
+      "height": 2,
+      "pages": 1,
+      "bitsPerSample": 8,
+      "before": {
+        "artist": "Synthetic Author",
+        "make": "Synthetic Camera",
+        "latitude": 46.5,
+        "longitude": 11.8
+      },
+      "after": {
+        "artist": null,
+        "make": null,
+        "latitude": null,
+        "longitude": null
+      }
+    },
+    {
+      "fixture": "tiff-lzw",
+      "mode": "all",
+      "file": "outputs/tiff-lzw-all.tiff",
+      "sourceSha256": "6a93074203a54132791cd3c0dd968497852aa90714dab2dc56952a4462dcbaf4",
+      "sourcePayloadSha256": "d64fbc127a00ac8495f0e9f1d2e9303ab8bc064c840117f90b615fc094ec8d53",
+      "sourceDecodedSha256": "fa2a49ee31127d8ee4c2cb49f6cd4837a35560d35f9174bb1becd5c3419abba9",
+      "outputSha256": "39c2dbda3911a418a6eb2784affd82ae2c1c7d1be8340e23a139b5b88a5fce52",
+      "payloadSha256": "d64fbc127a00ac8495f0e9f1d2e9303ab8bc064c840117f90b615fc094ec8d53",
+      "decodedSha256": "fa2a49ee31127d8ee4c2cb49f6cd4837a35560d35f9174bb1becd5c3419abba9",
+      "payloadUnchanged": true,
+      "pixelsUnchanged": true,
+      "width": 3,
+      "height": 2,
+      "pages": 1,
+      "bitsPerSample": 8,
+      "before": {
+        "artist": "Synthetic Author",
+        "make": "Synthetic Camera",
+        "latitude": 46.5,
+        "longitude": 11.8
+      },
+      "after": {
+        "artist": null,
+        "make": null,
+        "latitude": null,
+        "longitude": null
+      }
+    },
+    {
+      "fixture": "tiff-deflate",
+      "mode": "edit",
+      "file": "outputs/tiff-deflate-edit.tiff",
+      "sourceSha256": "53c2b87ae2b9ab3c53272aa85f043e9521e1e3b3318b70822328387c44957de3",
+      "sourcePayloadSha256": "c59f3d18d78fbacbe21d480f4061bd2b55b96ded8179aec64a83db94b2927b32",
+      "sourceDecodedSha256": "fa2a49ee31127d8ee4c2cb49f6cd4837a35560d35f9174bb1becd5c3419abba9",
+      "outputSha256": "7c6cd6c9668828525ae6f2c22ecb13fc950a4b8f6a4c4dc56b2afc302edd8291",
+      "payloadSha256": "c59f3d18d78fbacbe21d480f4061bd2b55b96ded8179aec64a83db94b2927b32",
+      "decodedSha256": "fa2a49ee31127d8ee4c2cb49f6cd4837a35560d35f9174bb1becd5c3419abba9",
+      "payloadUnchanged": true,
+      "pixelsUnchanged": true,
+      "width": 3,
+      "height": 2,
+      "pages": 1,
+      "bitsPerSample": 8,
+      "before": {
+        "artist": "Synthetic Author",
+        "make": "Synthetic Camera",
+        "latitude": 46.5,
+        "longitude": 11.8
+      },
+      "after": {
+        "artist": "Fidelity Edited",
+        "make": "Fidelity Camera",
+        "latitude": -33.5,
+        "longitude": 151.20000000000002
+      }
+    },
+    {
+      "fixture": "tiff-deflate",
+      "mode": "gps",
+      "file": "outputs/tiff-deflate-gps.tiff",
+      "sourceSha256": "53c2b87ae2b9ab3c53272aa85f043e9521e1e3b3318b70822328387c44957de3",
+      "sourcePayloadSha256": "c59f3d18d78fbacbe21d480f4061bd2b55b96ded8179aec64a83db94b2927b32",
+      "sourceDecodedSha256": "fa2a49ee31127d8ee4c2cb49f6cd4837a35560d35f9174bb1becd5c3419abba9",
+      "outputSha256": "865f83c1287ef52ef098858e883f25f04c6eb3ecda22a35072cfd498d6ad8f51",
+      "payloadSha256": "c59f3d18d78fbacbe21d480f4061bd2b55b96ded8179aec64a83db94b2927b32",
+      "decodedSha256": "fa2a49ee31127d8ee4c2cb49f6cd4837a35560d35f9174bb1becd5c3419abba9",
+      "payloadUnchanged": true,
+      "pixelsUnchanged": true,
+      "width": 3,
+      "height": 2,
+      "pages": 1,
+      "bitsPerSample": 8,
+      "before": {
+        "artist": "Synthetic Author",
+        "make": "Synthetic Camera",
+        "latitude": 46.5,
+        "longitude": 11.8
+      },
+      "after": {
+        "artist": "Synthetic Author",
+        "make": "Synthetic Camera",
+        "latitude": null,
+        "longitude": null
+      }
+    },
+    {
+      "fixture": "tiff-deflate",
+      "mode": "exif",
+      "file": "outputs/tiff-deflate-exif.tiff",
+      "sourceSha256": "53c2b87ae2b9ab3c53272aa85f043e9521e1e3b3318b70822328387c44957de3",
+      "sourcePayloadSha256": "c59f3d18d78fbacbe21d480f4061bd2b55b96ded8179aec64a83db94b2927b32",
+      "sourceDecodedSha256": "fa2a49ee31127d8ee4c2cb49f6cd4837a35560d35f9174bb1becd5c3419abba9",
+      "outputSha256": "f10e71d74bdfd61347a3a31fdcc6b3b57bec9963e36b652149aa40341e8f8476",
+      "payloadSha256": "c59f3d18d78fbacbe21d480f4061bd2b55b96ded8179aec64a83db94b2927b32",
+      "decodedSha256": "fa2a49ee31127d8ee4c2cb49f6cd4837a35560d35f9174bb1becd5c3419abba9",
+      "payloadUnchanged": true,
+      "pixelsUnchanged": true,
+      "width": 3,
+      "height": 2,
+      "pages": 1,
+      "bitsPerSample": 8,
+      "before": {
+        "artist": "Synthetic Author",
+        "make": "Synthetic Camera",
+        "latitude": 46.5,
+        "longitude": 11.8
+      },
+      "after": {
+        "artist": null,
+        "make": null,
+        "latitude": null,
+        "longitude": null
+      }
+    },
+    {
+      "fixture": "tiff-deflate",
+      "mode": "all",
+      "file": "outputs/tiff-deflate-all.tiff",
+      "sourceSha256": "53c2b87ae2b9ab3c53272aa85f043e9521e1e3b3318b70822328387c44957de3",
+      "sourcePayloadSha256": "c59f3d18d78fbacbe21d480f4061bd2b55b96ded8179aec64a83db94b2927b32",
+      "sourceDecodedSha256": "fa2a49ee31127d8ee4c2cb49f6cd4837a35560d35f9174bb1becd5c3419abba9",
+      "outputSha256": "f10e71d74bdfd61347a3a31fdcc6b3b57bec9963e36b652149aa40341e8f8476",
+      "payloadSha256": "c59f3d18d78fbacbe21d480f4061bd2b55b96ded8179aec64a83db94b2927b32",
+      "decodedSha256": "fa2a49ee31127d8ee4c2cb49f6cd4837a35560d35f9174bb1becd5c3419abba9",
+      "payloadUnchanged": true,
+      "pixelsUnchanged": true,
+      "width": 3,
+      "height": 2,
+      "pages": 1,
+      "bitsPerSample": 8,
+      "before": {
+        "artist": "Synthetic Author",
+        "make": "Synthetic Camera",
+        "latitude": 46.5,
+        "longitude": 11.8
+      },
+      "after": {
+        "artist": null,
+        "make": null,
+        "latitude": null,
+        "longitude": null
+      }
+    },
+    {
+      "fixture": "tiff-16bit",
+      "mode": "edit",
+      "file": "outputs/tiff-16bit-edit.tiff",
+      "sourceSha256": "1c0fa4bafec22022efadb2b3538b8a8c318a5ca7f66ac64bb723dd798e01ef4c",
+      "sourcePayloadSha256": "bb0fc6f8290f7e6ab0a0dd26f62abb19c35a5832580e4b6826cf0fa2eba52220",
+      "sourceDecodedSha256": "7ed3e3a5c3163272d60dd4f40e4acc8d753414c1012afc2fd8886267d2228ef2",
+      "outputSha256": "46ad69690adfe0db30610924034dd8f1fb912c5d06d3ea93c5bf9f7cfb31e38e",
+      "payloadSha256": "bb0fc6f8290f7e6ab0a0dd26f62abb19c35a5832580e4b6826cf0fa2eba52220",
+      "decodedSha256": "7ed3e3a5c3163272d60dd4f40e4acc8d753414c1012afc2fd8886267d2228ef2",
+      "payloadUnchanged": true,
+      "pixelsUnchanged": true,
+      "width": 3,
+      "height": 2,
+      "pages": 1,
+      "bitsPerSample": 16,
+      "before": {
+        "artist": "Synthetic Author",
+        "make": "Synthetic Camera",
+        "latitude": 46.5,
+        "longitude": 11.8
+      },
+      "after": {
+        "artist": "Fidelity Edited",
+        "make": "Fidelity Camera",
+        "latitude": -33.5,
+        "longitude": 151.20000000000002
+      }
+    },
+    {
+      "fixture": "tiff-16bit",
+      "mode": "gps",
+      "file": "outputs/tiff-16bit-gps.tiff",
+      "sourceSha256": "1c0fa4bafec22022efadb2b3538b8a8c318a5ca7f66ac64bb723dd798e01ef4c",
+      "sourcePayloadSha256": "bb0fc6f8290f7e6ab0a0dd26f62abb19c35a5832580e4b6826cf0fa2eba52220",
+      "sourceDecodedSha256": "7ed3e3a5c3163272d60dd4f40e4acc8d753414c1012afc2fd8886267d2228ef2",
+      "outputSha256": "f6304f02f4be43f943a8621e804917a475a09680528c2089e78c9c73a58d12dc",
+      "payloadSha256": "bb0fc6f8290f7e6ab0a0dd26f62abb19c35a5832580e4b6826cf0fa2eba52220",
+      "decodedSha256": "7ed3e3a5c3163272d60dd4f40e4acc8d753414c1012afc2fd8886267d2228ef2",
+      "payloadUnchanged": true,
+      "pixelsUnchanged": true,
+      "width": 3,
+      "height": 2,
+      "pages": 1,
+      "bitsPerSample": 16,
+      "before": {
+        "artist": "Synthetic Author",
+        "make": "Synthetic Camera",
+        "latitude": 46.5,
+        "longitude": 11.8
+      },
+      "after": {
+        "artist": "Synthetic Author",
+        "make": "Synthetic Camera",
+        "latitude": null,
+        "longitude": null
+      }
+    },
+    {
+      "fixture": "tiff-16bit",
+      "mode": "exif",
+      "file": "outputs/tiff-16bit-exif.tiff",
+      "sourceSha256": "1c0fa4bafec22022efadb2b3538b8a8c318a5ca7f66ac64bb723dd798e01ef4c",
+      "sourcePayloadSha256": "bb0fc6f8290f7e6ab0a0dd26f62abb19c35a5832580e4b6826cf0fa2eba52220",
+      "sourceDecodedSha256": "7ed3e3a5c3163272d60dd4f40e4acc8d753414c1012afc2fd8886267d2228ef2",
+      "outputSha256": "faa69504e2ad3535ad05560b6318457dd81c53341f23422d68b2ca3fde7514d1",
+      "payloadSha256": "bb0fc6f8290f7e6ab0a0dd26f62abb19c35a5832580e4b6826cf0fa2eba52220",
+      "decodedSha256": "7ed3e3a5c3163272d60dd4f40e4acc8d753414c1012afc2fd8886267d2228ef2",
+      "payloadUnchanged": true,
+      "pixelsUnchanged": true,
+      "width": 3,
+      "height": 2,
+      "pages": 1,
+      "bitsPerSample": 16,
+      "before": {
+        "artist": "Synthetic Author",
+        "make": "Synthetic Camera",
+        "latitude": 46.5,
+        "longitude": 11.8
+      },
+      "after": {
+        "artist": null,
+        "make": null,
+        "latitude": null,
+        "longitude": null
+      }
+    },
+    {
+      "fixture": "tiff-16bit",
+      "mode": "all",
+      "file": "outputs/tiff-16bit-all.tiff",
+      "sourceSha256": "1c0fa4bafec22022efadb2b3538b8a8c318a5ca7f66ac64bb723dd798e01ef4c",
+      "sourcePayloadSha256": "bb0fc6f8290f7e6ab0a0dd26f62abb19c35a5832580e4b6826cf0fa2eba52220",
+      "sourceDecodedSha256": "7ed3e3a5c3163272d60dd4f40e4acc8d753414c1012afc2fd8886267d2228ef2",
+      "outputSha256": "faa69504e2ad3535ad05560b6318457dd81c53341f23422d68b2ca3fde7514d1",
+      "payloadSha256": "bb0fc6f8290f7e6ab0a0dd26f62abb19c35a5832580e4b6826cf0fa2eba52220",
+      "decodedSha256": "7ed3e3a5c3163272d60dd4f40e4acc8d753414c1012afc2fd8886267d2228ef2",
+      "payloadUnchanged": true,
+      "pixelsUnchanged": true,
+      "width": 3,
+      "height": 2,
+      "pages": 1,
+      "bitsPerSample": 16,
+      "before": {
+        "artist": "Synthetic Author",
+        "make": "Synthetic Camera",
+        "latitude": 46.5,
+        "longitude": 11.8
+      },
+      "after": {
+        "artist": null,
+        "make": null,
+        "latitude": null,
+        "longitude": null
+      }
+    },
+    {
+      "fixture": "tiff-multipage",
+      "mode": "edit",
+      "file": "outputs/tiff-multipage-edit.tiff",
+      "sourceSha256": "c1bfc4258e8dde09c00448f5cba4b182d2ed85cce0f3c0f14fd3b586d842543c",
+      "sourcePayloadSha256": "27f1e196ce2b82b7ff7379f7e098b40ec872760d228e964d0d4e891c06ec762a",
+      "sourceDecodedSha256": "e3b0e8ac7ce1140fa4c311ccffe0fcd1975dadbda2b9f0cd604b4655a3debe79",
+      "outputSha256": "02a8a0fbfd2203a9669072bd07a8293327da9f8424d25c919834d47aa9b53919",
+      "payloadSha256": "27f1e196ce2b82b7ff7379f7e098b40ec872760d228e964d0d4e891c06ec762a",
+      "decodedSha256": "e3b0e8ac7ce1140fa4c311ccffe0fcd1975dadbda2b9f0cd604b4655a3debe79",
+      "payloadUnchanged": true,
+      "pixelsUnchanged": true,
+      "width": 3,
+      "height": 4,
+      "pages": 2,
+      "bitsPerSample": 8,
+      "before": {
+        "artist": "Synthetic Author",
+        "make": "Synthetic Camera",
+        "latitude": 46.5,
+        "longitude": 11.8
+      },
+      "after": {
+        "artist": "Fidelity Edited",
+        "make": "Fidelity Camera",
+        "latitude": -33.5,
+        "longitude": 151.20000000000002
+      }
+    },
+    {
+      "fixture": "tiff-multipage",
+      "mode": "gps",
+      "file": "outputs/tiff-multipage-gps.tiff",
+      "sourceSha256": "c1bfc4258e8dde09c00448f5cba4b182d2ed85cce0f3c0f14fd3b586d842543c",
+      "sourcePayloadSha256": "27f1e196ce2b82b7ff7379f7e098b40ec872760d228e964d0d4e891c06ec762a",
+      "sourceDecodedSha256": "e3b0e8ac7ce1140fa4c311ccffe0fcd1975dadbda2b9f0cd604b4655a3debe79",
+      "outputSha256": "a72b7060d04fa57ff18ee0e34e917f6730f5f198edf5e632dfc14f88bc415bc3",
+      "payloadSha256": "27f1e196ce2b82b7ff7379f7e098b40ec872760d228e964d0d4e891c06ec762a",
+      "decodedSha256": "e3b0e8ac7ce1140fa4c311ccffe0fcd1975dadbda2b9f0cd604b4655a3debe79",
+      "payloadUnchanged": true,
+      "pixelsUnchanged": true,
+      "width": 3,
+      "height": 4,
+      "pages": 2,
+      "bitsPerSample": 8,
+      "before": {
+        "artist": "Synthetic Author",
+        "make": "Synthetic Camera",
+        "latitude": 46.5,
+        "longitude": 11.8
+      },
+      "after": {
+        "artist": "Synthetic Author",
+        "make": "Synthetic Camera",
+        "latitude": null,
+        "longitude": null
+      }
+    },
+    {
+      "fixture": "tiff-multipage",
+      "mode": "exif",
+      "file": "outputs/tiff-multipage-exif.tiff",
+      "sourceSha256": "c1bfc4258e8dde09c00448f5cba4b182d2ed85cce0f3c0f14fd3b586d842543c",
+      "sourcePayloadSha256": "27f1e196ce2b82b7ff7379f7e098b40ec872760d228e964d0d4e891c06ec762a",
+      "sourceDecodedSha256": "e3b0e8ac7ce1140fa4c311ccffe0fcd1975dadbda2b9f0cd604b4655a3debe79",
+      "outputSha256": "077ed0f117fa2f28feea275629e5d266f9b883076ce86133c3e47b1203657915",
+      "payloadSha256": "27f1e196ce2b82b7ff7379f7e098b40ec872760d228e964d0d4e891c06ec762a",
+      "decodedSha256": "e3b0e8ac7ce1140fa4c311ccffe0fcd1975dadbda2b9f0cd604b4655a3debe79",
+      "payloadUnchanged": true,
+      "pixelsUnchanged": true,
+      "width": 3,
+      "height": 4,
+      "pages": 2,
+      "bitsPerSample": 8,
+      "before": {
+        "artist": "Synthetic Author",
+        "make": "Synthetic Camera",
+        "latitude": 46.5,
+        "longitude": 11.8
+      },
+      "after": {
+        "artist": null,
+        "make": null,
+        "latitude": null,
+        "longitude": null
+      }
+    },
+    {
+      "fixture": "tiff-multipage",
+      "mode": "all",
+      "file": "outputs/tiff-multipage-all.tiff",
+      "sourceSha256": "c1bfc4258e8dde09c00448f5cba4b182d2ed85cce0f3c0f14fd3b586d842543c",
+      "sourcePayloadSha256": "27f1e196ce2b82b7ff7379f7e098b40ec872760d228e964d0d4e891c06ec762a",
+      "sourceDecodedSha256": "e3b0e8ac7ce1140fa4c311ccffe0fcd1975dadbda2b9f0cd604b4655a3debe79",
+      "outputSha256": "077ed0f117fa2f28feea275629e5d266f9b883076ce86133c3e47b1203657915",
+      "payloadSha256": "27f1e196ce2b82b7ff7379f7e098b40ec872760d228e964d0d4e891c06ec762a",
+      "decodedSha256": "e3b0e8ac7ce1140fa4c311ccffe0fcd1975dadbda2b9f0cd604b4655a3debe79",
+      "payloadUnchanged": true,
+      "pixelsUnchanged": true,
+      "width": 3,
+      "height": 4,
+      "pages": 2,
+      "bitsPerSample": 8,
+      "before": {
+        "artist": "Synthetic Author",
+        "make": "Synthetic Camera",
+        "latitude": 46.5,
+        "longitude": 11.8
+      },
+      "after": {
+        "artist": null,
+        "make": null,
+        "latitude": null,
+        "longitude": null
+      }
+    },
+    {
+      "fixture": "webp-animated",
+      "mode": "edit",
+      "file": "outputs/webp-animated-edit.webp",
+      "sourceSha256": "5bd2afb3c912a73945cdd412c3a93015ae11a6f0c0cdae3c5ee7b035fdef28a6",
+      "sourcePayloadSha256": "c614c88b272ee9e3995273cc8847d0e3349c7f7cba8e49cb5d2488494ef6db9d",
+      "sourceDecodedSha256": "903649ce3cd6c08d95fdfb7f4c6936e48b12ed6b6cf2b42f95b215ea783372ef",
+      "outputSha256": "9352262dfbc10b732d14ea45f29b5d8fe91032664b28d5a2886f404135ac93ab",
+      "payloadSha256": "c614c88b272ee9e3995273cc8847d0e3349c7f7cba8e49cb5d2488494ef6db9d",
+      "decodedSha256": "903649ce3cd6c08d95fdfb7f4c6936e48b12ed6b6cf2b42f95b215ea783372ef",
+      "payloadUnchanged": true,
+      "pixelsUnchanged": true,
+      "width": 3,
+      "height": 4,
+      "pages": 2,
+      "bitsPerSample": 8,
+      "before": {
+        "artist": "Synthetic Author",
+        "make": "Synthetic Camera",
+        "latitude": 46.5,
+        "longitude": 11.8
+      },
+      "after": {
+        "artist": "Fidelity Edited",
+        "make": "Fidelity Camera",
+        "latitude": -33.5,
+        "longitude": 151.20000000000002
+      }
+    },
+    {
+      "fixture": "webp-animated",
+      "mode": "gps",
+      "file": "outputs/webp-animated-gps.webp",
+      "sourceSha256": "5bd2afb3c912a73945cdd412c3a93015ae11a6f0c0cdae3c5ee7b035fdef28a6",
+      "sourcePayloadSha256": "c614c88b272ee9e3995273cc8847d0e3349c7f7cba8e49cb5d2488494ef6db9d",
+      "sourceDecodedSha256": "903649ce3cd6c08d95fdfb7f4c6936e48b12ed6b6cf2b42f95b215ea783372ef",
+      "outputSha256": "6f698e94fd0167e98cf017806db65e726a7baf2579e1707f43f2c2f6f55ce7ab",
+      "payloadSha256": "c614c88b272ee9e3995273cc8847d0e3349c7f7cba8e49cb5d2488494ef6db9d",
+      "decodedSha256": "903649ce3cd6c08d95fdfb7f4c6936e48b12ed6b6cf2b42f95b215ea783372ef",
+      "payloadUnchanged": true,
+      "pixelsUnchanged": true,
+      "width": 3,
+      "height": 4,
+      "pages": 2,
+      "bitsPerSample": 8,
+      "before": {
+        "artist": "Synthetic Author",
+        "make": "Synthetic Camera",
+        "latitude": 46.5,
+        "longitude": 11.8
+      },
+      "after": {
+        "artist": "Synthetic Author",
+        "make": "Synthetic Camera",
+        "latitude": null,
+        "longitude": null
+      }
+    },
+    {
+      "fixture": "webp-animated",
+      "mode": "exif",
+      "file": "outputs/webp-animated-exif.webp",
+      "sourceSha256": "8818fbb1cee7adcd46e636416bcd75b22360fd8ecc170e88eac7a19a616d5c80",
+      "sourcePayloadSha256": "c614c88b272ee9e3995273cc8847d0e3349c7f7cba8e49cb5d2488494ef6db9d",
+      "sourceDecodedSha256": "903649ce3cd6c08d95fdfb7f4c6936e48b12ed6b6cf2b42f95b215ea783372ef",
+      "outputSha256": "8ed69399ce6bd718c148671710dd7783a2e4a166091f66c662f010355081d5ff",
+      "payloadSha256": "c614c88b272ee9e3995273cc8847d0e3349c7f7cba8e49cb5d2488494ef6db9d",
+      "decodedSha256": "903649ce3cd6c08d95fdfb7f4c6936e48b12ed6b6cf2b42f95b215ea783372ef",
+      "payloadUnchanged": true,
+      "pixelsUnchanged": true,
+      "width": 3,
+      "height": 4,
+      "pages": 2,
+      "bitsPerSample": 8,
+      "before": {
+        "artist": "Synthetic Author",
+        "make": "Synthetic Camera",
+        "latitude": 46.5,
+        "longitude": 11.8
+      },
+      "after": {
+        "artist": null,
+        "make": null,
+        "latitude": null,
+        "longitude": null
+      }
+    },
+    {
+      "fixture": "webp-animated",
+      "mode": "all",
+      "file": "outputs/webp-animated-all.webp",
+      "sourceSha256": "8818fbb1cee7adcd46e636416bcd75b22360fd8ecc170e88eac7a19a616d5c80",
+      "sourcePayloadSha256": "c614c88b272ee9e3995273cc8847d0e3349c7f7cba8e49cb5d2488494ef6db9d",
+      "sourceDecodedSha256": "903649ce3cd6c08d95fdfb7f4c6936e48b12ed6b6cf2b42f95b215ea783372ef",
+      "outputSha256": "8ed69399ce6bd718c148671710dd7783a2e4a166091f66c662f010355081d5ff",
+      "payloadSha256": "c614c88b272ee9e3995273cc8847d0e3349c7f7cba8e49cb5d2488494ef6db9d",
+      "decodedSha256": "903649ce3cd6c08d95fdfb7f4c6936e48b12ed6b6cf2b42f95b215ea783372ef",
+      "payloadUnchanged": true,
+      "pixelsUnchanged": true,
+      "width": 3,
+      "height": 4,
+      "pages": 2,
+      "bitsPerSample": 8,
+      "before": {
+        "artist": "Synthetic Author",
+        "make": "Synthetic Camera",
+        "latitude": 46.5,
+        "longitude": 11.8
+      },
+      "after": {
+        "artist": null,
+        "make": null,
+        "latitude": null,
+        "longitude": null
+      }
+    }
+  ],
+  "originalZip": {
+    "entries": 9,
+    "method": "STORE",
+    "allSourceBytesIdentical": true
+  },
+  "decoder": {
+    "sharp": "0.35.4",
+    "libvips": "8.18.6"
+  },
+  "engineSha256": {
+    "metadata-formats.js": "6b669696e93be5bed6469c5d8bccaaca1e176bd7dae7c3c9d09694c5eb5f70c5",
+    "jpeg-and-zip.js": "9298cd262a2e2c238e3df025d6bfd4d361189fbe57810868376b3a7330b0e3e8"
+  }
+}

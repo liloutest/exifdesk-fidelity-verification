@@ -1,0 +1,70 @@
+{
+  "version": "1.0.0",
+  "date": "2026-10-30",
+  "license": "Synthetic fixture images and their transformed copies: CC0-1.0. Code and third-party libraries retain their own licenses; see README.md.",
+  "fixtures": [
+    {
+      "id": "jpeg",
+      "ext": "jpeg",
+      "type": "image/jpeg",
+      "file": "fixtures/jpeg.jpeg",
+      "sha256": "97fc9edc4263e68aaa095bd52351ef8cdadc701dcd19d35f29c75b249b844d00"
+    },
+    {
+      "id": "png",
+      "ext": "png",
+      "type": "image/png",
+      "file": "fixtures/png.png",
+      "sha256": "4f9fe067303381f4d864bdf7cca0f3156aaec3f4846563b316218db132c2ddc9"
+    },
+    {
+      "id": "webp-lossless",
+      "ext": "webp",
+      "type": "image/webp",
+      "file": "fixtures/webp-lossless.webp",
+      "sha256": "fd6030a1765d6bdd52c59c3ed7a91ce2beb59863d2e15d94b5f9a993ca84ef0c"
+    },
+    {
+      "id": "webp-lossy",
+      "ext": "webp",
+      "type": "image/webp",
+      "file": "fixtures/webp-lossy.webp",
+      "sha256": "2b78bc66168d3ea017356631f304a1d071551b7eeb0c86b0a6afae863df67ac6"
+    },
+    {
+      "id": "tiff-lzw",
+      "ext": "tiff",
+      "type": "image/tiff",
+      "file": "fixtures/tiff-lzw.tiff",
+      "sha256": "6a93074203a54132791cd3c0dd968497852aa90714dab2dc56952a4462dcbaf4"
+    },
+    {
+      "id": "tiff-deflate",
+      "ext": "tiff",
+      "type": "image/tiff",
+      "file": "fixtures/tiff-deflate.tiff",
+      "sha256": "53c2b87ae2b9ab3c53272aa85f043e9521e1e3b3318b70822328387c44957de3"
+    },
+    {
+      "id": "tiff-16bit",
+      "ext": "tiff",
+      "type": "image/tiff",
+      "file": "fixtures/tiff-16bit.tiff",
+      "sha256": "1c0fa4bafec22022efadb2b3538b8a8c318a5ca7f66ac64bb723dd798e01ef4c"
+    },
+    {
+      "id": "tiff-multipage",
+      "ext": "tiff",
+      "type": "image/tiff",
+      "file": "fixtures/tiff-multipage.tiff",
+      "sha256": "c1bfc4258e8dde09c00448f5cba4b182d2ed85cce0f3c0f14fd3b586d842543c"
+    },
+    {
+      "id": "webp-animated",
+      "ext": "webp",
+      "type": "image/webp",
+      "file": "fixtures/webp-animated.webp",
+      "sha256": "5bd2afb3c912a73945cdd412c3a93015ae11a6f0c0cdae3c5ee7b035fdef28a6"
+    }
+  ]
+}
